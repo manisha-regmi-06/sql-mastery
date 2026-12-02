@@ -1,4 +1,3 @@
-cat << 'EOF' > README.md
 # SQL Mastery: Beginner to Advanced (MySQL 8.0+)
 
 A structured, hands-on SQL curriculum and practice repository designed to take learners from **zero SQL knowledge** to **advanced query optimization and database engineering**. Built for **MySQL 8.0+**.
