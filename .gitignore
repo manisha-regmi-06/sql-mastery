@@ -1,0 +1,16 @@
+# OS & Editor files
+.DS_Store
+Thumbs.db
+Desktop.ini
+*.swp
+*.swo
+*~
+
+# MySQL Workbench temporary / backup files
+*.mwb.bak
+*.sql~
+*.log
+
+# Environment / local credentials
+.env
+*.cnf
